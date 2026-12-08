@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Flow has been replaced by **[tools.rpy3.com/flow](https://tools.rpy3.com/flow)** — please go there for the latest version.
+
 <p align="center">
   <img src="docs/images/appicon.png" alt="Flow Logo" width="128" height="128" style="border-radius: 28px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);" />
 </p>
